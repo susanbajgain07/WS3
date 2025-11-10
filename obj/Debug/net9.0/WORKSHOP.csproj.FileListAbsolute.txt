@@ -1,0 +1,14 @@
+C:\C# 3RD YEAR\WORKSHOP\bin\Debug\net9.0\WORKSHOP.exe
+C:\C# 3RD YEAR\WORKSHOP\bin\Debug\net9.0\WORKSHOP.deps.json
+C:\C# 3RD YEAR\WORKSHOP\bin\Debug\net9.0\WORKSHOP.runtimeconfig.json
+C:\C# 3RD YEAR\WORKSHOP\bin\Debug\net9.0\WORKSHOP.dll
+C:\C# 3RD YEAR\WORKSHOP\bin\Debug\net9.0\WORKSHOP.pdb
+C:\C# 3RD YEAR\WORKSHOP\obj\Debug\net9.0\WORKSHOP.GeneratedMSBuildEditorConfig.editorconfig
+C:\C# 3RD YEAR\WORKSHOP\obj\Debug\net9.0\WORKSHOP.AssemblyInfoInputs.cache
+C:\C# 3RD YEAR\WORKSHOP\obj\Debug\net9.0\WORKSHOP.AssemblyInfo.cs
+C:\C# 3RD YEAR\WORKSHOP\obj\Debug\net9.0\WORKSHOP.csproj.CoreCompileInputs.cache
+C:\C# 3RD YEAR\WORKSHOP\obj\Debug\net9.0\WORKSHOP.dll
+C:\C# 3RD YEAR\WORKSHOP\obj\Debug\net9.0\refint\WORKSHOP.dll
+C:\C# 3RD YEAR\WORKSHOP\obj\Debug\net9.0\WORKSHOP.pdb
+C:\C# 3RD YEAR\WORKSHOP\obj\Debug\net9.0\WORKSHOP.genruntimeconfig.cache
+C:\C# 3RD YEAR\WORKSHOP\obj\Debug\net9.0\ref\WORKSHOP.dll
